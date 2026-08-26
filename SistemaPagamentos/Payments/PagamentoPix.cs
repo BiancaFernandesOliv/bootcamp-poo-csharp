@@ -2,6 +2,7 @@
 
 namespace SistemaPagamentos.Payments {
     public class PagamentoPix : FormaPagamento {
+        public override string Nome => "PIX";
 
         public override decimal CalcularValorFinal(decimal valor) {
 

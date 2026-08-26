@@ -12,5 +12,11 @@
         Nome = nome;
         CPF = cpf;
     }
+
+    public void AlterarNome(string novoNome) {
+        if (string.IsNullOrWhiteSpace(novoNome)) throw new ArgumentException("Nome é inválido");
+
+        Nome = novoNome;
+    }
 }
 
